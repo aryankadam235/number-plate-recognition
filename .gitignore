@@ -1,0 +1,4 @@
+plates/
+plates.db
+__pycache__/
+*.csv

@@ -1,0 +1,5 @@
+fast-alpr[onnx]
+easyocr
+opencv-python
+customtkinter
+pillow
